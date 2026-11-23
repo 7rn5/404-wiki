@@ -21,6 +21,11 @@
 | PacketMine | クリック対象ブロックの採掘を補助 | 専用実装 |
 | Refill | ホットバーの少ないスタックを補充 | 専用実装 |
 | SpeedMine | ブロック採掘速度を補助 | 専用実装 |
+| AutoDupe | 複製関連の機能を想定した名前だけの仮登録。機能処理は存在しません | 仮登録 |
+
+## 仮登録
+
+AutoDupeはReferenceModuleCatalogがPlayerカテゴリへ追加する仮登録です。ReferenceModuleの処理分岐にAutoDupeの動作は存在せず、機能として利用できる実装ではありません。
 
 ## Setting一覧
 

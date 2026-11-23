@@ -81,7 +81,7 @@
       "title": "Combat / 戦闘",
       "category": "Modules",
       "summary": "16個の登録項目とSetting名・実装状態を記載。",
-      "file": "data/sites/404/pages/modules/combat.md",
+      "file": "pages/modules/combat.md",
       "layout": "catalog",
       "status": "16 entries"
     },
@@ -90,7 +90,7 @@
       "title": "Movement / 移動",
       "category": "Modules",
       "summary": "18個の登録項目とSetting名・実装状態を記載。",
-      "file": "data/sites/404/pages/modules/movement.md",
+      "file": "pages/modules/movement.md",
       "layout": "catalog",
       "status": "18 entries"
     },
@@ -99,7 +99,7 @@
       "title": "Player / プレイヤー",
       "category": "Modules",
       "summary": "15個の登録項目とSetting名・実装状態を記載。",
-      "file": "data/sites/404/pages/modules/player.md",
+      "file": "pages/modules/player.md",
       "layout": "catalog",
       "status": "15 entries"
     },
@@ -108,7 +108,7 @@
       "title": "Render / 描画",
       "category": "Modules",
       "summary": "30個の登録項目とSetting名・実装状態を記載。",
-      "file": "data/sites/404/pages/modules/render.md",
+      "file": "pages/modules/render.md",
       "layout": "catalog",
       "status": "30 entries"
     },
@@ -117,7 +117,7 @@
       "title": "Exploit / 挙動変更",
       "category": "Modules",
       "summary": "8個の登録項目とSetting名・実装状態を記載。",
-      "file": "data/sites/404/pages/modules/exploit.md",
+      "file": "pages/modules/exploit.md",
       "layout": "catalog",
       "status": "8 entries"
     },
@@ -126,7 +126,7 @@
       "title": "World / ワールド",
       "category": "Modules",
       "summary": "6個の登録項目とSetting名・実装状態を記載。",
-      "file": "data/sites/404/pages/modules/world.md",
+      "file": "pages/modules/world.md",
       "layout": "catalog",
       "status": "6 entries"
     },
@@ -135,7 +135,7 @@
       "title": "Misc / その他",
       "category": "Modules",
       "summary": "9個の登録項目とSetting名・実装状態を記載。",
-      "file": "data/sites/404/pages/modules/misc.md",
+      "file": "pages/modules/misc.md",
       "layout": "catalog",
       "status": "9 entries"
     },
@@ -144,7 +144,7 @@
       "title": "Chat / チャット",
       "category": "Modules",
       "summary": "4個の登録項目とSetting名・実装状態を記載。",
-      "file": "data/sites/404/pages/modules/chat.md",
+      "file": "pages/modules/chat.md",
       "layout": "catalog",
       "status": "4 entries"
     },
@@ -153,7 +153,7 @@
       "title": "Client / HUD",
       "category": "Modules",
       "summary": "16個の登録項目とSetting名・実装状態を記載。",
-      "file": "data/sites/404/pages/modules/client-hud.md",
+      "file": "pages/modules/client-hud.md",
       "layout": "catalog",
       "status": "16 entries"
     },
