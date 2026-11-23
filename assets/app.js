@@ -14,7 +14,7 @@ function inline(src,base){
  let html=esc(src), tick=String.fromCharCode(96), store=[];
  html=html.replace(new RegExp(tick+"([^"+tick+"\\n]+)"+tick,"g"),(_,v)=>{const key="ZZCODE"+store.length+"ZZ";store.push("<code>"+v+"</code>");return key;});
  html=html.replace(/!\[([^\]]*)\]\(([^)]+)\)/g,(_,alt,raw)=>{const url=hrefOk(raw,base);return url?'<img src="'+esc(url)+'" alt="'+alt+'" loading="lazy">':alt;});
- html=html.replace(/\[([^\]]+)\]\(([^)]+)\)/g,(_,label,raw)=>{const url=hrefOk(raw);if(!url)return label;const ext=/^https?:\/\//i.test(url);return '<a href="'+esc(url)+'"'+(ext?' target="_blank" rel="noopener noreferrer"':"")+">"+label+"</a>";});
+ html=html.replace(/\[([^\]]+)\]\(([^)]+)\)/g,(_,label,raw)=>{const url=hrefOk(raw,base);if(!url)return label;const ext=/^https?:\/\//i.test(url);return '<a href="'+esc(url)+'"'+(ext?' target="_blank" rel="noopener noreferrer"':"")+">"+label+"</a>";});
  html=html.replace(/\*\*([^*]+)\*\*/g,"<strong>$1</strong>").replace(/__([^_]+)__/g,"<strong>$1</strong>").replace(/\*([^*]+)\*/g,"<em>$1</em>").replace(/_([^_]+)_/g,"<em>$1</em>").replace(/~~([^~]+)~~/g,"<del>$1</del>");
  return html.replace(/ZZCODE(\d+)ZZ/g,(_,n)=>store[Number(n)]||"");
 }
