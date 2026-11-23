@@ -1,35 +1,34 @@
-# 404 NotFound Wiki
+# 404-NotFound Wiki
 
-404-NotFound の公式Wikiです。Minecraft Java Edition 1.21.4 / Java 21 向けの操作ガイド、設定、モジュール一覧、開発資料を掲載します。
-
-## このWikiの編集方法
-
-このサイトは表示プログラムとWikiデータを分離した静的サイトです。Markdown本文・ページ一覧・表示テーマをデータフォルダから読み込みます。ページを追加・編集するとき、表示プログラムのコードを変更する必要はありません。
-
-- 本文: `data/sites/404/pages/**/*.md`
-- ページ一覧・ナビゲーション: `data/sites/404/pages.json` と `data/sites/404/navigation.json`
-- 現在のサイト・テーマ: `data/current.json`
-- テーマ: `data/themes/<theme-folder>/theme.json` と `layouts.json`
-- 表示プログラム: `assets/app.js` と `assets/style.css`
-
-### ページを追加する
-
-1. `data/sites/404/pages/` 以下に Markdown ファイルを追加します。
-2. `data/sites/404/pages.json` にページID・タイトル・概要・Markdownファイルのパス・レイアウトを登録します。
-3. `data/sites/404/navigation.json` の任意のセクションにページIDを追加します。
-
-Markdownは標準的な見出し・段落・リスト・表・引用・コードブロック・リンクに対応します。内部リンクは `#/ページID` を使用します。
-
-### 見た目を切り替える
-
-`data/current.json` の `theme` を `themes/mono` または `themes/glass` に変更します。色・余白・角丸・カード列数などは各テーマフォルダのJSONにあります。表示ロジックは共通です。
+Minecraft Java Edition 1.21.4 向け 404-NotFound クライアントのWikiです。
 
 ## GitHub Pages
 
-このリポジトリはブランチのルートから公開する構成です。GitHub Pages の設定で `main` ブランチの `/(root)` を公開元に選択してください。GitHub Pages はこのリポジトリの静的ファイルをそのまま配信します。ビルド用の Actions workflow は使用しません。
+GitHub Pagesの設定で **Deploy from a branch** を選び、Branchを **main**、Folderを **/(root)** にしてください。Actions workflowやビルド処理は使いません。
 
-## ソースとの対応
+設定後のURL: https://7rn5.github.io/404-wiki/
 
-掲載内容は `7rn5/404` の `main` ブランチ、参照コミット `3cfe8d0cf4cfcc815811dda05c2730f2fdfb17eb` を確認して作成しています。機能の実装状態は、クラス名だけでなく `ModuleManager` の登録と実装コードを基準に記載します。
+## データと表示プログラムの分離
 
-ソースが更新された場合、Wikiの「ソース確認情報」と該当ページを確認してから内容を更新してください。
+- index.html: ページの外枠
+- assets/app.js: JSONとMarkdownを読み込む共通表示プログラム
+- assets/style.css: 共通コンポーネントとレスポンシブ表示
+- data/current.json: 現在使うサイト・テーマのフォルダを指定
+- data/sites/<site-folder>/: Markdown本文、ページ一覧、ナビゲーション
+- data/themes/<theme-folder>/: 色・サイズ・ページレイアウト
+
+### データフォルダを切り替える
+
+data/current.jsonのsiteとthemeの値を変更します。たとえばthemeをthemes/glassへ変えると別テーマになります。表示コードの変更は不要です。
+
+### ページを追加する
+
+1. data/sites/404/pages/以下へMarkdownファイルを追加
+2. pages.jsonにID、タイトル、説明、ファイルパス、layoutを登録
+3. navigation.jsonへページIDを追加
+
+Markdown本文はページ単位で保存します。見出し、段落、リスト、引用、表、リンク、画像、コードブロックに対応します。HTMLは実行せず文字としてエスケープします。ページ間リンクはハッシュルート形式を使用します。
+
+### レイアウト
+
+各ページのlayoutにはhome、guide、article、catalog、referenceを指定できます。テーマ側layouts.jsonでページ幅やカード列数を変更できます。

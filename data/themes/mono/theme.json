@@ -1,0 +1,25 @@
+{
+  "id": "mono",
+  "name": "Monochrome Dark",
+  "tokens": {
+    "bg": "#09090b",
+    "bgElevated": "#101013",
+    "surface": "#131317",
+    "surfaceRaised": "#19191f",
+    "surfaceHover": "#202027",
+    "text": "#f2f2f4",
+    "muted": "#96969f",
+    "subtle": "#666671",
+    "border": "#292930",
+    "borderStrong": "#3b3b45",
+    "accent": "#f1f1f4",
+    "accentInk": "#09090b",
+    "codeBg": "#0d0d10",
+    "calloutBg": "#17171c",
+    "sidebarWidth": "258px",
+    "articleWidth": "900px",
+    "rightWidth": "210px",
+    "radius": "12px",
+    "homeColumns": "2"
+  }
+}

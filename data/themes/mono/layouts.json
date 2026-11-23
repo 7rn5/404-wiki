@@ -1,0 +1,18 @@
+{
+  "home": {
+    "articleWidth": "1080px",
+    "homeColumns": 2
+  },
+  "guide": {
+    "articleWidth": "850px"
+  },
+  "article": {
+    "articleWidth": "900px"
+  },
+  "catalog": {
+    "articleWidth": "1100px"
+  },
+  "reference": {
+    "articleWidth": "980px"
+  }
+}

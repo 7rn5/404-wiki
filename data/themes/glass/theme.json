@@ -1,0 +1,25 @@
+{
+  "id": "glass",
+  "name": "Soft Glass",
+  "tokens": {
+    "bg": "#0c1015",
+    "bgElevated": "rgba(16,22,29,.94)",
+    "surface": "rgba(28,36,46,.78)",
+    "surfaceRaised": "rgba(38,48,61,.82)",
+    "surfaceHover": "rgba(52,65,81,.86)",
+    "text": "#eef3f8",
+    "muted": "#a8b4c1",
+    "subtle": "#718092",
+    "border": "rgba(180,198,218,.17)",
+    "borderStrong": "rgba(200,218,238,.28)",
+    "accent": "#e7f2ff",
+    "accentInk": "#10202f",
+    "codeBg": "rgba(5,9,14,.8)",
+    "calloutBg": "rgba(28,40,54,.72)",
+    "sidebarWidth": "270px",
+    "articleWidth": "940px",
+    "rightWidth": "220px",
+    "radius": "16px",
+    "homeColumns": "2"
+  }
+}

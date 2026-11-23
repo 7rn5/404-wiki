@@ -1,0 +1,5 @@
+{
+  "site": "sites/404",
+  "theme": "themes/mono",
+  "note": "Change these folder paths to switch the active wiki dataset and theme."
+}

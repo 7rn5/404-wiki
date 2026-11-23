@@ -1,0 +1,15 @@
+{
+  "id": "404-notfound",
+  "title": "404-NotFound Wiki",
+  "brand": "404 NOT FOUND",
+  "tagline": "CLIENT DOCUMENTATION",
+  "description": "Minecraft Java Edition 1.21.4 向け Fabric クライアントの公式Wiki",
+  "minecraft": "Minecraft 1.21.4",
+  "javaVersion": "21",
+  "modVersion": "0.1",
+  "wikiRepository": "https://github.com/7rn5/404-wiki",
+  "sourceRepository": "https://github.com/7rn5/404",
+  "sourceCommit": "3cfe8d0cf4cfcc815811dda05c2730f2fdfb17eb",
+  "sourceDate": "2026-11-23",
+  "language": "ja-JP"
+}
