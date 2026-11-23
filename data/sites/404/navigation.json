@@ -1,0 +1,52 @@
+{
+  "sections": [
+    {
+      "title": "START HERE",
+      "pages": [
+        "index",
+        "guide-install",
+        "guide-first-steps"
+      ]
+    },
+    {
+      "title": "INTERFACE",
+      "pages": [
+        "guide-clickgui",
+        "guide-hud",
+        "guide-settings",
+        "guide-config",
+        "guide-commands"
+      ]
+    },
+    {
+      "title": "MODULES",
+      "pages": [
+        "modules-index",
+        "module-combat",
+        "module-movement",
+        "module-player",
+        "module-render",
+        "module-exploit",
+        "module-world",
+        "module-misc",
+        "module-chat",
+        "module-client-hud"
+      ]
+    },
+    {
+      "title": "DEVELOPMENT",
+      "pages": [
+        "dev-architecture",
+        "dev-api",
+        "dev-build"
+      ]
+    },
+    {
+      "title": "REFERENCE",
+      "pages": [
+        "reference-troubleshooting",
+        "reference-source-status"
+      ]
+    }
+  ]
+}

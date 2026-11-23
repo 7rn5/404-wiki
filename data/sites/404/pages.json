@@ -1,0 +1,201 @@
+{
+  "version": 1,
+  "pages": [
+    {
+      "id": "index",
+      "title": "404 Wiki",
+      "category": "Overview",
+      "summary": "404-NotFoundの導入、操作、モジュール、設定、開発情報をまとめた公式Wikiです。",
+      "file": "pages/index.md",
+      "layout": "home",
+      "status": "Official Wiki",
+      "heroTitle": "404 / NOT FOUND"
+    },
+    {
+      "id": "guide-install",
+      "title": "導入ガイド",
+      "category": "Getting Started",
+      "summary": "Minecraft 1.21.4とJava 21環境での導入手順。",
+      "file": "pages/guide/install.md",
+      "layout": "guide"
+    },
+    {
+      "id": "guide-first-steps",
+      "title": "最初の操作",
+      "category": "Getting Started",
+      "summary": "初回起動後の基本操作と設定の保存先。",
+      "file": "pages/guide/first-steps.md",
+      "layout": "guide"
+    },
+    {
+      "id": "guide-clickgui",
+      "title": "ClickGUI",
+      "category": "Interface",
+      "summary": "カテゴリウィンドウ、モジュール、設定ウィンドウ、検索の操作。",
+      "file": "pages/guide/clickgui.md",
+      "layout": "guide"
+    },
+    {
+      "id": "guide-hud",
+      "title": "HUD Editor",
+      "category": "Interface",
+      "summary": "HUDモジュールとゲーム画面の表示要素の編集。",
+      "file": "pages/guide/hud-editor.md",
+      "layout": "guide"
+    },
+    {
+      "id": "guide-settings",
+      "title": "設定タイプ",
+      "category": "Interface",
+      "summary": "Boolean、Slider、Enum、Color、String、Key Bindなどの操作。",
+      "file": "pages/guide/settings.md",
+      "layout": "guide"
+    },
+    {
+      "id": "guide-config",
+      "title": "設定と保存",
+      "category": "Interface",
+      "summary": "メイン設定、名前付き設定、GUI、Friend/Enemyの保存。",
+      "file": "pages/guide/config.md",
+      "layout": "guide"
+    },
+    {
+      "id": "guide-commands",
+      "title": "コマンド",
+      "category": "Interface",
+      "summary": "接頭辞、名前付き設定、Friend/Enemy管理のコマンド。",
+      "file": "pages/guide/commands.md",
+      "layout": "reference"
+    },
+    {
+      "id": "modules-index",
+      "title": "モジュール一覧",
+      "category": "Modules",
+      "summary": "ModuleManager登録を基準にした全カテゴリの一覧。",
+      "file": "pages/modules/index.md",
+      "layout": "catalog",
+      "status": "123 registered names"
+    },
+    {
+      "id": "module-combat",
+      "title": "Combat / 戦闘",
+      "category": "Modules",
+      "summary": "16個の登録項目とSetting名・実装状態を記載。",
+      "file": "data/sites/404/pages/modules/combat.md",
+      "layout": "catalog",
+      "status": "16 entries"
+    },
+    {
+      "id": "module-movement",
+      "title": "Movement / 移動",
+      "category": "Modules",
+      "summary": "18個の登録項目とSetting名・実装状態を記載。",
+      "file": "data/sites/404/pages/modules/movement.md",
+      "layout": "catalog",
+      "status": "18 entries"
+    },
+    {
+      "id": "module-player",
+      "title": "Player / プレイヤー",
+      "category": "Modules",
+      "summary": "15個の登録項目とSetting名・実装状態を記載。",
+      "file": "data/sites/404/pages/modules/player.md",
+      "layout": "catalog",
+      "status": "15 entries"
+    },
+    {
+      "id": "module-render",
+      "title": "Render / 描画",
+      "category": "Modules",
+      "summary": "30個の登録項目とSetting名・実装状態を記載。",
+      "file": "data/sites/404/pages/modules/render.md",
+      "layout": "catalog",
+      "status": "30 entries"
+    },
+    {
+      "id": "module-exploit",
+      "title": "Exploit / 挙動変更",
+      "category": "Modules",
+      "summary": "8個の登録項目とSetting名・実装状態を記載。",
+      "file": "data/sites/404/pages/modules/exploit.md",
+      "layout": "catalog",
+      "status": "8 entries"
+    },
+    {
+      "id": "module-world",
+      "title": "World / ワールド",
+      "category": "Modules",
+      "summary": "6個の登録項目とSetting名・実装状態を記載。",
+      "file": "data/sites/404/pages/modules/world.md",
+      "layout": "catalog",
+      "status": "6 entries"
+    },
+    {
+      "id": "module-misc",
+      "title": "Misc / その他",
+      "category": "Modules",
+      "summary": "9個の登録項目とSetting名・実装状態を記載。",
+      "file": "data/sites/404/pages/modules/misc.md",
+      "layout": "catalog",
+      "status": "9 entries"
+    },
+    {
+      "id": "module-chat",
+      "title": "Chat / チャット",
+      "category": "Modules",
+      "summary": "4個の登録項目とSetting名・実装状態を記載。",
+      "file": "data/sites/404/pages/modules/chat.md",
+      "layout": "catalog",
+      "status": "4 entries"
+    },
+    {
+      "id": "module-client-hud",
+      "title": "Client / HUD",
+      "category": "Modules",
+      "summary": "16個の登録項目とSetting名・実装状態を記載。",
+      "file": "data/sites/404/pages/modules/client-hud.md",
+      "layout": "catalog",
+      "status": "16 entries"
+    },
+    {
+      "id": "dev-architecture",
+      "title": "アーキテクチャ",
+      "category": "Development",
+      "summary": "API / Clientのソース分割、初期化、イベント、Mixin、描画と設定の構造。",
+      "file": "pages/development/architecture.md",
+      "layout": "article"
+    },
+    {
+      "id": "dev-api",
+      "title": "API・イベント",
+      "category": "Development",
+      "summary": "Setting、EventBus、イベント型、Mixinからのイベント発火。",
+      "file": "pages/development/api.md",
+      "layout": "article"
+    },
+    {
+      "id": "dev-build",
+      "title": "ビルド・開発環境",
+      "category": "Development",
+      "summary": "Java 21、Gradle Wrapper、通常JARと難読化JARの生成方法。",
+      "file": "pages/development/build.md",
+      "layout": "guide"
+    },
+    {
+      "id": "reference-troubleshooting",
+      "title": "トラブルシューティング",
+      "category": "Reference",
+      "summary": "起動、設定、描画、依存関係、ビルド時の確認項目。",
+      "file": "pages/reference/troubleshooting.md",
+      "layout": "article"
+    },
+    {
+      "id": "reference-source-status",
+      "title": "ソース確認情報",
+      "category": "Reference",
+      "summary": "参照コミット、ソースファイル数、登録数と注意事項。",
+      "file": "pages/reference/source-status.md",
+      "layout": "reference"
+    }
+  ]
+}
