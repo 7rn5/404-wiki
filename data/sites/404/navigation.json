@@ -38,7 +38,8 @@
       "pages": [
         "dev-architecture",
         "dev-api",
-        "dev-build"
+        "dev-build",
+        "dev-source-map"
       ]
     },
     {

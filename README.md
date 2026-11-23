@@ -4,7 +4,7 @@ Minecraft Java Edition 1.21.4 向け 404-NotFound クライアントのWikiで�
 
 ## GitHub Pages
 
-GitHub Pagesの設定で **Deploy from a branch** を選び、Branchを **main**、Folderを **/(root)** にしてください。Actions workflowやビルド処理は使いません。
+GitHub Pagesの設定で **Deploy from a branch** を選び、Branchを **main**、Folderを **/(root)** にしてください。独自の .github/workflows ファイルやカスタムビルド手順は追加していません。ブランチ公開を設定すると、GitHub Pages側の管理されたデプロイ処理で公開されます。
 
 設定後のURL: https://7rn5.github.io/404-wiki/
 

@@ -196,6 +196,14 @@
       "summary": "参照コミット、ソースファイル数、登録数と注意事項。",
       "file": "pages/reference/source-status.md",
       "layout": "reference"
+    },
+    {
+      "id": "dev-source-map",
+      "title": "ソース構成マップ",
+      "category": "Development",
+      "summary": "API、GUI、モジュール、Manager、Mixin、描画、リソースの実際のディレクトリ構成。",
+      "file": "pages/development/source-map.md",
+      "layout": "reference"
     }
   ]
 }

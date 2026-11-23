@@ -45,6 +45,7 @@
 - src/client/resources/fabric.mod.json：Fabric metadata
 - src/client/resources/notfound.mixins.json：Mixin登録
 - README.md、docs/ARCHITECTURE.md、docs/DEVELOPMENT.md、docs/module.md：既存ドキュメント
+- [ソース構成マップ](#/dev-source-map)：パッケージとディレクトリの用途
 
 ## 実装状態の注意
 
