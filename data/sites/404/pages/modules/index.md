@@ -1,44 +1,14 @@
-# モジュール一覧
+# モジュール情報
 
-このページはmainブランチのModuleManager登録とReferenceModuleCatalogを基準にしています。登録名だけで機能の完成度を判断せず、実装状態も確認してください。
+404-NotFoundには、ゲーム内の操作画面から管理する複数の機能が含まれています。
 
-## カテゴリ一覧
+この公開Wikiでは、個別機能の完全な一覧、機能ごとの詳細説明、設定項目名や数値、内部実装に関する情報は公開していません。
 
-| カテゴリ | 登録数 | 内容 |
-|---|---:|---|
-| Combat | 16 | 戦闘操作 |
-| Misc | 9 | その他の補助 |
-| Render | 30 | 描画・表示 |
-| Movement | 18 | 移動 |
-| Player | 15 | プレイヤー操作・インベントリ |
-| Client / HUD | 16 | クライアントGUIとHUD |
-| Exploit | 8 | クライアント挙動の変更 |
-| World | 6 | ワールド操作 |
-| Chat | 4 | チャット |
-| 仮登録 | 1 | AutoDupe |
-| 合計 | 123 | 重複名を除外した一意な登録数 |
+利用できる機能は、アカウントの利用権限と導入中のバージョンによって異なる場合があります。実際に利用可能な内容は、正規の配布元から入手したMODを起動し、ゲーム内の画面で確認してください。
 
-## 実装状態の見方
+## 公開ガイド
 
-- **専用実装**：モジュール専用Javaクラスに処理が存在します。
-- **共通実装**：ReferenceModuleの共通クラスがモジュール名で処理を分岐します。
-- **HUD専用**：HudModule系のクラスで画面表示を行います。
-- **仮登録**：名前を登録しますが、現行の共通処理に機能本体がありません。
+- [ClickGUIの基本操作](#/guide-clickgui)
+- [設定の使い方](#/guide-settings)
+- [HUD Editor](#/guide-hud)
 
-## カテゴリ別ページ
-
-- [Combat / 戦闘](#/module-combat)
-- [Movement / 移動](#/module-movement)
-- [Player / プレイヤー](#/module-player)
-- [Render / 描画](#/module-render)
-- [Exploit / 挙動変更](#/module-exploit)
-- [World / ワールド](#/module-world)
-- [Misc / その他](#/module-misc)
-- [Chat / チャット](#/module-chat)
-- [Client / HUD](#/module-client-hud)
-
-## 登録処理の補足
-
-ModuleManager.registerは、すでに同じ表示名が登録されている場合に後続の登録を無視します。HUD Speedクラスはソースにありますが、Movement Speedと名前が重複するため、現行登録順では登録されません。
-
-AutoDupeはReferenceModuleCatalogが追加する仮登録です。ReferenceModuleの処理分岐にはAutoDupeの機能本体がありません。
