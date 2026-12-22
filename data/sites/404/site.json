@@ -8,7 +8,7 @@
   "javaVersion": "21",
   "modVersion": "0.3",
   "wikiRepository": "https://github.com/7rn5/404-wiki",
-  "sourceCommit": "private",
+  "sourceCommit": "current",
   "sourceDate": "2026-12-22",
   "language": "ja-JP"
 }
