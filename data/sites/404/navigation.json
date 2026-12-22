@@ -19,34 +19,10 @@
       ]
     },
     {
-      "title": "MODULES",
+      "title": "HELP",
       "pages": [
         "modules-index",
-        "module-combat",
-        "module-movement",
-        "module-player",
-        "module-render",
-        "module-exploit",
-        "module-world",
-        "module-misc",
-        "module-chat",
-        "module-client-hud"
-      ]
-    },
-    {
-      "title": "DEVELOPMENT",
-      "pages": [
-        "dev-architecture",
-        "dev-api",
-        "dev-build",
-        "dev-source-map"
-      ]
-    },
-    {
-      "title": "REFERENCE",
-      "pages": [
-        "reference-troubleshooting",
-        "reference-source-status"
+        "reference-troubleshooting"
       ]
     }
   ]
