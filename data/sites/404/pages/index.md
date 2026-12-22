@@ -1,53 +1,38 @@
 # 404-NotFound
 
-404-NotFound は Minecraft Java Edition 1.21.4 向けの Fabric クライアントMODです。このWikiでは導入、基本操作、GUI、設定、コマンド、モジュール、開発構成を案内します。
+404-NotFound は Minecraft Java Edition 1.21.4 向けの Fabric クライアントMODです。このWikiでは、導入方法、基本操作、画面設定、設定の保存方法を案内します。
 
 ## はじめに
 
 | 知りたいこと | ページ |
 |---|---|
 | 初めて導入する | [導入ガイド](#/guide-install) |
-| 最初の操作 | [最初の操作](#/guide-first-steps) |
-| ClickGUIの操作 | [ClickGUI](#/guide-clickgui) |
+| 起動後の操作 | [最初の操作](#/guide-first-steps) |
+| ClickGUIの使い方 | [ClickGUI](#/guide-clickgui) |
 | HUDを編集する | [HUD Editor](#/guide-hud) |
-| モジュールを探す | [モジュール一覧](#/modules-index) |
-| 設定を保存する | [設定と保存](#/guide-config) |
-| コマンドを調べる | [コマンド](#/guide-commands) |
-| 開発・ビルド | [開発ガイド](#/dev-build) |
+| 設定を保存する | [設定の保存](#/guide-config) |
+| 基本コマンドを確認する | [基本コマンド](#/guide-commands) |
+| 公開情報の範囲 | [モジュール情報](#/modules-index) |
 
-## クライアント情報
+## 対応環境
 
 | 項目 | 内容 |
 |---|---|
 | Minecraft | Java Edition 1.21.4 |
 | Java | 21 |
-| Fabric Loader | 開発時0.16.9、metadataは0.16.2以上を要求 |
-| Mod ID | notfound |
-| 表示名 | 404-NotFound |
-| ソース内バージョン | 0.1 |
-| ライセンス | MIT |
+| Fabric Loader | 0.16.2以上 |
+| 404-NotFound | 0.3 |
 
-## モジュールカテゴリ
+## 基本的な機能
 
-Combat、Movement、Player、Render、Exploit、World、Misc、Chat、Clientの9カテゴリです。HUD要素もClient内に登録され、HudManagerによって個別に描画されます。
+404-NotFoundは、ゲーム内の操作画面から機能の有効・無効や設定を管理できます。画面表示の編集、操作キーの変更、設定の保存にも対応しています。
 
-- [Combat / 戦闘](#/module-combat)
-- [Movement / 移動](#/module-movement)
-- [Player / プレイヤー](#/module-player)
-- [Render / 描画](#/module-render)
-- [Exploit / 挙動変更](#/module-exploit)
-- [World / ワールド](#/module-world)
-- [Misc / その他](#/module-misc)
-- [Chat / チャット](#/module-chat)
-- [Client / HUD](#/module-client-hud)
+## 公開情報について
 
-## このWikiのデータ構造
+このWikiは導入と基本的な使い方を中心とした公開ガイドです。個別モジュールの完全な一覧、詳細な設定値、内部動作や開発資料は掲載していません。利用できる機能と設定は、導入したバージョンのゲーム内表示を確認してください。
 
-ページ本文はMarkdown、ページ一覧とナビゲーションはJSON、テーマは専用フォルダのJSONで管理します。ページや文章、テーマを変更するときに表示コードを毎回変更する必要はありません。編集手順はリポジトリのREADMEに記載しています。
+## 利用上の注意
 
-## 注意事項
-
-- ソースにクラスや登録名が存在することは、すべての環境での動作保証を意味しません。
-- ReferenceModuleを使う共通実装と、機能専用のクラスを区別してください。
-- サーバー上での利用は、そのサーバーのルールと利用規約に従ってください。
-- 認証情報、個人情報、サーバーアドレスなどを含むローカル設定ファイルを公開リポジトリへアップロードしないでください。
+- Minecraft本体、Java、Fabric Loaderの対応バージョンを揃えてください。
+- マルチプレイでは接続先サーバーのルールと利用規約を守ってください。
+- 認証情報や個人情報を含むファイル、ログを公開しないでください。
