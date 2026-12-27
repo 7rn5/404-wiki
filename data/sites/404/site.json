@@ -3,12 +3,12 @@
   "title": "404-NotFound Wiki",
   "brand": "404 NOT FOUND",
   "tagline": "CLIENT GUIDE",
-  "description": "Minecraft Java Edition 1.21.4 向け 404-NotFound クライアントの公開ガイド",
+  "description": "Minecraft Java Edition 1.21.4 向け 404-NotFound の公開ガイドと全147 Moduleの機能・処理方式",
   "minecraft": "Minecraft 1.21.4",
   "javaVersion": "21",
   "modVersion": "0.3",
   "wikiRepository": "https://github.com/7rn5/404-wiki",
-  "sourceCommit": "current",
-  "sourceDate": "2026-12-22",
+  "sourceCommit": "a36b6b0b1fe831dd9a57530a723c62f30eaa7a5e",
+  "sourceDate": "2026-12-27",
   "language": "ja-JP"
 }

@@ -19,9 +19,23 @@
       ]
     },
     {
-      "title": "HELP",
+      "title": "MODULE CATALOG",
       "pages": [
         "modules-index",
+        "modules-combat",
+        "modules-player",
+        "modules-movement",
+        "modules-render",
+        "modules-world",
+        "modules-exploit",
+        "modules-misc",
+        "modules-chat",
+        "modules-client"
+      ]
+    },
+    {
+      "title": "HELP",
+      "pages": [
         "reference-troubleshooting"
       ]
     }

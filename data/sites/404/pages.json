@@ -69,12 +69,13 @@
     },
     {
       "id": "modules-index",
-      "title": "モジュール情報",
-      "category": "Public Information",
-      "summary": "公開Wikiで案内する機能情報の範囲について。",
+      "title": "全Module一覧",
+      "category": "Module Catalog",
+      "summary": "ModuleManagerに登録された147個すべての機能概要と処理方式。",
       "file": "pages/modules/index.md",
-      "layout": "article",
-      "status": "Public Information"
+      "layout": "catalog",
+      "status": "147 Modules",
+      "heroTitle": "MODULE CATALOG"
     },
     {
       "id": "reference-troubleshooting",
@@ -83,6 +84,87 @@
       "summary": "導入、起動、GUI、設定に関する一般的な確認方法。",
       "file": "pages/reference/troubleshooting.md",
       "layout": "article"
+    },
+    {
+      "id": "modules-combat",
+      "title": "Combat",
+      "category": "Module Catalog",
+      "summary": "16 modules — 攻撃・ターゲット選択・装備・設置処理。",
+      "file": "pages/modules/combat.md",
+      "layout": "catalog",
+      "status": "16 Modules"
+    },
+    {
+      "id": "modules-player",
+      "title": "Player",
+      "category": "Module Catalog",
+      "summary": "18 modules — インベントリ・アイテム使用・採掘・視点操作。",
+      "file": "pages/modules/player.md",
+      "layout": "catalog",
+      "status": "18 Modules"
+    },
+    {
+      "id": "modules-movement",
+      "title": "Movement",
+      "category": "Module Catalog",
+      "summary": "18 modules — 移動入力・速度・ジャンプ・飛行制御。",
+      "file": "pages/modules/movement.md",
+      "layout": "catalog",
+      "status": "18 Modules"
+    },
+    {
+      "id": "modules-render",
+      "title": "Render",
+      "category": "Module Catalog",
+      "summary": "52 modules — Entity・World・HUD・環境・カメラ描画。",
+      "file": "pages/modules/render.md",
+      "layout": "catalog",
+      "status": "52 Modules"
+    },
+    {
+      "id": "modules-world",
+      "title": "World",
+      "category": "Module Catalog",
+      "summary": "5 modules — ブロック探索・採掘・設置・トンネル作成。",
+      "file": "pages/modules/world.md",
+      "layout": "catalog",
+      "status": "5 Modules"
+    },
+    {
+      "id": "modules-exploit",
+      "title": "Exploit",
+      "category": "Module Catalog",
+      "summary": "7 modules — Packet・衝突・Tick処理への限定的な介入。",
+      "file": "pages/modules/exploit.md",
+      "layout": "catalog",
+      "status": "7 Modules"
+    },
+    {
+      "id": "modules-misc",
+      "title": "Misc",
+      "category": "Module Catalog",
+      "summary": "7 modules — 接続管理・FakePlayer・NoteBotなどの補助機能。",
+      "file": "pages/modules/misc.md",
+      "layout": "catalog",
+      "status": "7 Modules"
+    },
+    {
+      "id": "modules-chat",
+      "title": "Chat",
+      "category": "Module Catalog",
+      "summary": "5 modules — チャット送受信・翻訳・装備警告。",
+      "file": "pages/modules/chat.md",
+      "layout": "catalog",
+      "status": "5 Modules"
+    },
+    {
+      "id": "modules-client",
+      "title": "Client",
+      "category": "Module Catalog",
+      "summary": "19 modules — ClickGUI・HUD・テーマ・Discord連携。",
+      "file": "pages/modules/client.md",
+      "layout": "catalog",
+      "status": "19 Modules"
     }
   ]
 }
