@@ -18,7 +18,7 @@ Clientカテゴリには、ClickGUI・テーマ・HUD編集・表示情報・Dis
 
 **処理:** Right ShiftのToggle bindでGUIを開閉し、GUIスケール・色・検索・ツールチップ・アニメーションなどの設定を提供します。Module本体の有効化処理とは独立した画面コントローラーです。
 
-
+[ソースコード](https://github.com/7rn5/404/blob/a36b6b0b1fe831dd9a57530a723c62f30eaa7a5e/client/src/main/java/notfound/features/module/client/ClickGui.java)
 
 ### Client
 
@@ -66,7 +66,7 @@ Clientカテゴリには、ClickGUI・テーマ・HUD編集・表示情報・Dis
 
 **処理:** TextHudModuleのbuildLinesでFPS情報を文字列へ更新し、色設定とDynamic Colorを反映してHudManagerから描画します。
 
-
+[ソースコード](https://github.com/7rn5/404/blob/a36b6b0b1fe831dd9a57530a723c62f30eaa7a5e/client/src/main/java/notfound/features/module/hud/Fps.java)
 
 ### HUDeditor
 
@@ -82,7 +82,7 @@ Clientカテゴリには、ClickGUI・テーマ・HUD編集・表示情報・Dis
 
 **処理:** 静的Getterから共通テキストカラーとPlate設定を提供し、各HudModuleが個別設定より優先する共通スタイルとして利用します。
 
-
+[ソースコード](https://github.com/7rn5/404/blob/a36b6b0b1fe831dd9a57530a723c62f30eaa7a5e/client/src/main/java/notfound/features/module/hud/Hud.java)
 
 ### Inventory
 
@@ -146,7 +146,7 @@ Clientカテゴリには、ClickGUI・テーマ・HUD編集・表示情報・Dis
 
 **処理:** Tickごとに前回位置と現在位置のX/Z差を測定し、20Ticks/秒で換算します。移動値を平滑化してTextHudModuleの行へ反映します。
 
-
+[ソースコード](https://github.com/7rn5/404/blob/a36b6b0b1fe831dd9a57530a723c62f30eaa7a5e/client/src/main/java/notfound/features/module/hud/Speed.java)
 
 ### Watermark
 
